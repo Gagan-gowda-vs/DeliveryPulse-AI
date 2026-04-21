@@ -1,0 +1,54 @@
+
+For productivity_score
+
+    What your formula is doing
+        productivity_score = commit_frequency / team_size
+        👉 In plain English:
+
+    It calculates average commits per developer.
+
+    So instead of total activity, you’re measuring:
+
+    “How active is each developer on average?”
+
+
+    🎯 What it actually measures
+
+        Your metric is answering:
+
+        “Are developers actively contributing, relative to team size?”
+
+        Not just:
+
+        ❌ “Is there a lot of work?”
+        ✅ “Is each person contributing enough?”
+
+
+    This metric is not true productivity, it's a proxy signal.
+
+    Because:
+
+    1 commit ≠ 1 unit of work
+    Someone can:
+    make 20 tiny commits → looks productive
+    make 1 big feature commit → looks unproductive
+
+
+
+
+
+    🧩 Why your threshold < 2 makes sense
+
+    You wrote:
+
+    if productivity_score < 2:
+        risk_score += 1
+
+    That means:
+
+    👉 If each dev is doing less than ~2 commits per time period,
+    👉 You suspect:
+
+    blockers
+    low engagement
+    delays

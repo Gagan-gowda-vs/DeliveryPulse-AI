@@ -1,0 +1,55 @@
+python -m venv venv
+
+venv\Scripts\activate   # Windows
+
+
+
+
+streamlit run src/dashboard/app.py
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+deliverypulse-ai/
+│
+├── venv/                      # virtual environment
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── dataset.csv
+│
+├── src/
+│   ├── data/
+│   │   └── generate_data.py
+│   │
+│   ├── model/
+│   │   ├── train_model.py
+│   │   └── predict.py
+│   │
+│   ├── simulation/
+│   │   └── simulator.py
+│   │
+│   ├── dashboard/
+│   │   └── app.py
+│   │
+│   ├── alerts/
+│   │   └── alert_engine.py
+│
+├── models/
+│   └── model.pkl
+│
+├── requirements.txt
+└── README.md
+
+
